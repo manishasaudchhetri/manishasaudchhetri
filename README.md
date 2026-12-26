@@ -36,7 +36,7 @@ Learning, experimenting, building projects, and developing the skills to turn da
 
 🌐 Let's Connect
 
-[- 💼 LinkedIn:(https://www.linkedin.com/in/manisha-saud-3466813a4/)]
+- 💼 LinkedIn:(https://www.linkedin.com/in/manisha-saud-3466813a4/)
 - 📧 Email: [manishasaudchhetri@gmail.com]
 
 ---
