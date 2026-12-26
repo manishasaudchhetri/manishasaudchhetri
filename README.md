@@ -1,6 +1,4 @@
-
-
-<!--🌷 Hey there, I'm Manisha!
+🌷 Hey there, I'm Manisha!
 
 Welcome to my little corner of GitHub!
 
