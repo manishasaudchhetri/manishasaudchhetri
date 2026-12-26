@@ -24,6 +24,13 @@ This is where I document my learning journey, showcase my projects, and continuo
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
+## 🧠 Interests
+
+- **Business & Strategy:** Passionate about business case studies, business models, market trends, and understanding how companies grow and make decisions.
+- **Data & Technology:** Exploring data analytics, business intelligence, emerging technologies, and how data drives real-world decisions.
+- **Hobbies:** Journaling, reading, writing, exploring new ideas, and discovering interesting perspectives through podcasts.
+- **Digital World:** Interested in digital marketing, content creation, social media trends, and the evolving creator economy.
+
 ### 🌱 Currently Growing
 
 Learning, experimenting, building projects, and developing the skills to turn data into better decisions.
