@@ -3,17 +3,19 @@
 
 Welcome to my little corner of GitHub!
 
-I'm a B.Com student exploring the world of Data Analytics and Business Analytics. I enjoy working with data, discovering patterns, solving problems, and turning raw information into meaningful insights.
+I'm a B.Com student building my path in **Business Analytics**. I enjoy understanding how businesses work, asking the right questions, solving problems, and turning data into practical recommendations.
 
-This is where I document my learning journey, showcase my projects, and continuously develop my analytical skills.
+This is where I document my learning journey, showcase my projects, and develop my business analysis skills.
+
 
 ### ✨ What you'll find here
 
-- 📊 Data Analytics projects and experiments.
-- 📈 Interactive dashboards and data visualisations.
-- 🗃️ SQL queries and database analysis.
-- 🐍 Python projects for data exploration and analysis.
-- 🌱 My journey of learning and growing in analytics.
+- 💼 Business analysis projects and case studies
+- 📝 Requirement documents (BRDs) and problem statements.
+- 📈 Interactive dashboards that support business decisions.
+- 🗃️ SQL and Python analysis to answer business questions.
+- 🌱 My journey of learning and growing as a business analyst.
+
 
 ### 💻 Tech Stack
 
@@ -26,14 +28,16 @@ This is where I document my learning journey, showcase my projects, and continuo
 
 ## 🧠 Interests
 
-- **Business & Strategy:** Passionate about business case studies, business models, market trends, and understanding how companies grow and make decisions.
-- **Data & Technology:** Exploring data analytics, business intelligence, emerging technologies, and how data drives real-world decisions.
-- **Hobbies:** Journaling, reading, writing, exploring new ideas, and discovering interesting perspectives through podcasts.
-- **Digital World:** Interested in digital marketing, content creation, social media trends, and the evolving creator economy.
+**Business & Strategy:** Exploring how companies operate, grow, and solve problems.
+- **Data & Technology:** Learning how business intelligence and emerging technologies drive real-world decisions.
+- **Hobbies:** Journaling, reading, writing, exploring new ideas, and discovering perspectives through podcasts.
+- **Digital World:** Interested in digital marketing, content creation, social media trends, and the creator economy.
+
+
 
 ### 🌱 Currently Growing
 
-Learning, experimenting, building projects, and developing the skills to turn data into better decisions.
+Learning, experimenting, building projects, and developing the skills to turn business problems into better decisions.
 
 
 ### 🌐 Let's Connect
@@ -52,6 +56,4 @@ Learning, experimenting, building projects, and developing the skills to turn da
 
 ---
 
-<p align="center">
-  Curiosity drives the questions. Data helps find the answers. 🌷
-</p>
+<p align="center">Curiosity drives the questions. Analysis turns them into decisions. 🌷</p>
